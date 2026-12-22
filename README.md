@@ -177,7 +177,7 @@ why, a second strategy is applied, which is to search through the PATH environme
 
 It gets the value of your PATH environment variable, and iterates through the directories listed
 in this variable, trying to find the Zig compiler in one of them. This approach is much
-slower than the first one, but is more garanteed to work.
+slower than the first one, but is more guaranteed to work.
 
 
 
